@@ -1,0 +1,7 @@
+
+comment_get | /api/comment | GET | 댓글 조회 |   | result': [{ 'name': ,'content': }]
+comment_save | /api/comment | POST | 댓글 저장 | FormData('name', ''),('comment', ''),('personal_password', '') | 저장 완료 됐습니다'
+comment_edit | /api/comment | PATCH | 댓글 수정 | FormData('id', ''),('comment', ''),('personal_password', '') | 수정 완료 됐습니다'
+comment_del | /api/comment | DELETE | 댓글 삭제 | FormData('id', ''),('personal_password', '') | 삭제 완료 됐습니다'
+post_team | /api/post/:teamId(2개) | GET | 팀 게시글 조회 |   | result': [{'content': 팀 약속, 배운 것들}]
+post_person | /api/post/:postId(4개)/(5개) | GET | 개인 프로필 조회 |   | result': [{'content': 개인정보 5가지}]
